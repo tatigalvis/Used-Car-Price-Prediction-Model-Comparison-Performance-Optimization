@@ -1,0 +1,2 @@
+# Used-Car-Price-Prediction-Model-Comparison-Performance-Optimization
+Developed machine learning models to predict used car prices using historical data. Compared Linear Regression, Decision Tree, Random Forest, and Gradient Boosting models, optimizing performance using RMSE. Evaluated trade-offs between accuracy, training time, and prediction speed to identify the best model for real-time applications.
